@@ -19,7 +19,7 @@ h2{font-size:21px;letter-spacing:-.03em;margin:0}
 .hero{display:grid;grid-template-columns:auto 1fr 1.65fr;gap:24px;padding:26px;align-items:center;
 background:radial-gradient(ellipse at left top,#153235,transparent 70%),#101b27}
 .ring{display:grid;place-items:center;width:134px;aspect-ratio:1;border-radius:50%;
-background:conic-gradient(var(--mint) 34%,#293d48 0)}
+background:conic-gradient(var(--mint) 38%,#293d48 0)}
 .ring strong{display:grid;place-items:center;background:#12242c;border-radius:50%;width:86%;aspect-ratio:1;font-size:36px;letter-spacing:-.06em}
 .score{font-size:26px;font-weight:650;letter-spacing:-.04em}
 p{margin:5px 0 0;font-size:15px}
@@ -68,10 +68,10 @@ ul{padding-left:50px;padding-right:14px}
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/VULKAN_RESEARCH_PLAN.md">Research plan ↗</a></nav>
 <h1>R5 (Vulkan) research progress</h1>
 <section class="hero">
-<div class="ring"><strong>34%</strong></div>
-<div><div class="tag">Overall</div><div class="score">11 of 32</div>Required milestones
-<p><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/8e5bf01cae0099264c871a387c0d206077ef74a4/" title="First-parent commits since 712683f1d. Each merge counts once.">8 research commits</a></p></div>
-<div class="next"><strong class="tag">Next up · Phase 1B</strong><p>Compare Vulkan and reference11 readbacks directly, inject faults and exercise multiple frames in flight.</p></div>
+<div class="ring"><strong>38%</strong></div>
+<div><div class="tag">Overall</div><div class="score">12 of 32</div>Required milestones
+<p><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/a366af5c18280b879896f5d80273f9ba6a9b83bb/" title="First-parent commits since 712683f1d. Each merge counts once.">11 research commits</a></p></div>
+<div class="next"><strong class="tag">Next up · Phase 2</strong><p>Adopt the frozen DX12 draw, reproduce it in detached D3D11 and disambiguate shader provenance.</p></div>
 </section>
 <div class="row"><h2>Phases</h2><p>Expand a phase for milestones and evidence</p></div>
 <section class="phases"><details class="complete">
@@ -84,12 +84,12 @@ ul{padding-left:50px;padding-right:14px}
           <span class="bars"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i></span><span class="count">4/4</span>
           <em>100%</em></summary>
           <p>Reuse the stationary controls and identify missing observations.</p><ul><li class="done"><span>✓</span>Audit Phase 1A archives and overhead.</li><li class="done"><span>✓</span>Reconcile draws, fallback counts and main, PiP and shadow IDs.</li><li class="done"><span>✓</span>Check stationary versus moving coverage and capture gaps.</li><li class="done"><span>✓</span>Freeze a representative opaque family and workloads with measured noise.</li></ul></details>
-<details class="started" open>
+<details class="complete">
           <summary><b>1B</b><strong>Vulkan standalone</strong>
-          <span class="bars"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i></i></span><span class="count">3/4</span>
-          <em>75%</em></summary>
-          <p>Establish native Vulkan correctness on known inputs.</p><ul><li class="done"><span>✓</span>Reproduce the sweep and classify failures with DXC HLSL 2018 and SPIR-V validation.</li><li class="done"><span>✓</span>Recheck adapter features and depth/stencil probe under synchronization validation.</li><li class="done"><span>✓</span>Draw the shared indexed fixture on one graphics queue across two views and frames.</li><li class="todo"><span>○</span>Match reference11 readbacks, detect order/history faults and stress descriptor and upload retirement.</li></ul></details>
-<details class="waiting">
+          <span class="bars"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i></span><span class="count">4/4</span>
+          <em>100%</em></summary>
+          <p>Establish native Vulkan correctness on known inputs.</p><ul><li class="done"><span>✓</span>Reproduce the sweep and classify failures with DXC HLSL 2018 and SPIR-V validation.</li><li class="done"><span>✓</span>Recheck adapter features and depth/stencil probe under synchronization validation.</li><li class="done"><span>✓</span>Draw the shared indexed fixture on one graphics queue across two views and frames.</li><li class="done"><span>✓</span>Match reference11 readbacks, detect order/history faults and stress descriptor and upload retirement.</li></ul></details>
+<details class="waiting" open>
           <summary><b>2</b><strong>Identical inputs</strong>
           <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
           <em>0%</em></summary>
@@ -115,11 +115,11 @@ ul{padding-left:50px;padding-right:14px}
           <em>0%</em></summary>
           <p>Decide whether a Windows production port is justified.</p><ul><li class="todo"><span>○</span>Recheck a second workload and hardware coverage.</li><li class="todo"><span>○</span>Audit parity, timing, latency, memory, mods and feature gaps.</li><li class="todo"><span>○</span>Obtain a fresh Codex review and resolve findings.</li><li class="todo"><span>○</span>Publish go, redirect or stop, retained shared improvements, a separate production estimate and the final engineering and AI retrospective.</li></ul></details></section>
 <p>All 32 milestones count equally, including the first runnable build in Phase 4B. Percentages measure research coverage, not time remaining.</p>
-<section class="proof"><h2>Validation</h2><p>Seven R4 launch ledgers reconciled. Both adapters passed depth and stencil. The indexed Vulkan fixture passed eight repetitions on the RTX 3090. No Vulkan game run yet.</p>
+<section class="proof"><h2>Validation</h2><p>All 14 attachments matched WARP. The RTX 3090 passed 128 two-frame batches and all 14 fault controls. Two source candidates share identical vertex bytecode. No Vulkan game run yet.</p>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/DECISIONS.md">Decisions</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/CONTRIBUTORS.md">Model performance</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/REVIEWS.md">Reviews</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/RETROSPECTIVE.md">Retrospective</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/VULKAN_CHECKPOINT.md#stationary-workload">Stationary workload</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/TIMING.md">Timing</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/STANDALONE.md">GPU results</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/CONTRACT.md">Fixture contract</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/CPU_TESTS.md">CPU tests</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/SHADERS.md">Shader sweep</a>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/VULKAN_CHECKPOINT.md">Latest checkpoint</a>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-research/docs/VULKAN_CHECKPOINT.md">Checkpoint history</a></section>
 <footer><span>Dashboard by GPT-6.3 Astra · Tracker by GPT-6.1 Terra and GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/8e5bf01cae0099264c871a387c0d206077ef74a4">8e5bf01ca</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/a366af5c18280b879896f5d80273f9ba6a9b83bb">a366af5c1</a></footer>
 </main></body></html>
