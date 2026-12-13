@@ -1,11 +1,15 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R5 (Vulkan) research · OGSR</title>
+<title>R5 (Vulkan) · Native Cordon and research · OGSR</title>
 <style>
 :root{color-scheme:dark;--line:#293846;--dim:#a6b8c9;--mint:#68ebbe;--sky:#86cbff}
 *{box-sizing:border-box}
 body{margin:0;background:#0a1018;color:#eff6fc;font:16px/1.5 system-ui,sans-serif}
+#native{display:none}
+#native:target{display:block}
+#native:target ~ #research{display:none}
+.switch{font-weight:700;color:var(--sky)}
 main{width:min(980px,94%);margin:auto;padding:28px 0}
 a{color:var(--sky);text-underline-offset:3px}
 nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -19,7 +23,7 @@ h2{font-size:21px;letter-spacing:-.03em;margin:0}
 .hero{display:grid;grid-template-columns:auto 1fr 1.65fr;gap:24px;padding:26px;align-items:center;
 background:radial-gradient(ellipse at left top,#153235,transparent 70%),#101b27}
 .ring{display:grid;place-items:center;width:134px;aspect-ratio:1;border-radius:50%;
-background:conic-gradient(var(--mint) 84%,#293d48 0)}
+background:conic-gradient(var(--mint) var(--progress),#293d48 0)}
 .ring strong{display:grid;place-items:center;background:#12242c;border-radius:50%;width:86%;aspect-ratio:1;font-size:36px;letter-spacing:-.06em}
 .score{font-size:26px;font-weight:650;letter-spacing:-.04em}
 p{margin:5px 0 0;font-size:15px}
@@ -53,10 +57,10 @@ footer{padding-top:22px;font-size:12px}
 .hero{grid-template-columns:auto 1fr;gap:16px;padding:20px}
 .next{grid-column:1/-1;border:0;border-top:1px solid var(--line);padding:14px 0 0}
 .ring{width:105px}.ring strong{font-size:29px}
-summary{gap:10px;padding:14px;grid-template-columns:30px 1.5fr 1fr 30px 44px 12px}
+summary{gap:10px;padding:14px;grid-template-columns:34px 1.5fr 1fr 30px 44px 12px}
 details p{margin-left:54px}ul{padding-left:75px}}
 @media(max-width:580px){
-summary{grid-template-columns:28px 1fr auto auto 12px;gap:8px;font-size:14px}
+summary{grid-template-columns:34px 1fr auto auto 12px;gap:8px;font-size:14px}
 .bars{grid-row:2;grid-column:2/5}i{height:5px}
 details p{margin:0 14px 12px;font-size:14px}
 ul{padding-left:50px;padding-right:14px}
@@ -64,12 +68,90 @@ ul{padding-left:50px;padding-right:14px}
 .tag{font-size:11px}.hero,.proof{padding:16px}main{padding-top:16px}}
 </style></head>
 <body><main>
-<nav><strong>OGSR / Renderer</strong><span>Updated 13 December 2026</span>
+<div id="native">
+<nav><strong>OGSR / Renderer</strong>
+<a class="switch" href="#research">Research tracker ↗</a><span>Updated 13 December 2026</span>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md">Level plan ↗</a></nav>
+<h1>Native Vulkan · Cordon</h1>
+<section class="hero">
+<div class="ring" style="--progress:0%"><strong>0%</strong></div>
+<div><div class="tag">N0–N8 · Delivery</div><div class="score">0 of 36</div>Level checks
+<p>N9–N10 · 0 of 8 follow-up checks</p></div>
+<div class="next"><strong class="tag">Next up · Phase N0</strong><p>Pin the Cordon save and settings. Record an R4 walk through an outdoor area and a doorway, then repeat it to measure camera and image variation.</p></div>
+</section>
+<div class="row"><h2>Phases</h2><p>Expand a phase for milestones and evidence</p></div>
+<section class="phases"><details class="waiting" open>
+          <summary><b>N0</b><strong>R4 reference</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Establish the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#what-counts-as-success">Cordon reference</a> on the existing GA installation.</p><ul><li class="todo"><span>○</span>Pin the save, game content, engine build, shader set, adapter and driver by revision or digest.</li><li class="todo"><span>○</span>Define a single-view preview profile and a full delivery profile. Record the required passes and exclusions for each.</li><li class="todo"><span>○</span>Record stationary, walking, doorway, turn and PiP transitions with camera matrices and actor poses.</li><li class="todo"><span>○</span>Repeat each R4 control and freeze comparison limits for colour, depth, motion and visibility before testing Vulkan.</li></ul></details>
+<details class="waiting">
+          <summary><b>N1</b><strong>Level data</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Separate <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#1-capture-the-cpu-inputs-before-r4-creates-resources">level decoding</a> from GPU upload.</p><ul><li class="todo"><span>○</span>Read packed Cordon assets through the engine filesystem without creating a graphics device.</li><li class="todo"><span>○</span>Reconcile vertex formats, index ranges, alternate meshes and progressive LODs with R4.</li><li class="todo"><span>○</span>Match material lists, visual hierarchies, sector roots and portal links across repeated loads.</li><li class="todo"><span>○</span>Reject invalid ranges and broken references in CPU tests. Confirm that R4 still reproduces its control.</li></ul></details>
+<details class="waiting">
+          <summary><b>N2</b><strong>Native startup</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Run the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#2-bring-vulkan-through-normal-startup">ordinary game startup</a> with Vulkan owning the engine window.</p><ul><li class="todo"><span>○</span>Select the Vulkan renderer before device creation. Keep R4 as the default and report startup failures explicitly.</li><li class="todo"><span>○</span>Present the loading screen, text and UI through Vulkan and reach the normal level load callback.</li><li class="todo"><span>○</span>Validate shader bindings, persistent buffers, per-frame descriptors and uploads with overlapping submissions.</li><li class="todo"><span>○</span>Test stale handles, early reuse, resize, shutdown and relaunch with Vulkan validation enabled.</li></ul></details>
+<details class="waiting">
+          <summary><b>N3</b><strong>Live geometry</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Draw <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#3-draw-escape-from-the-live-level-stream">real Cordon geometry</a> under the live actor camera. Diagnostic colours are acceptable here.</p><ul><li class="todo"><span>○</span>Upload terrain and buildings from the live level stream and draw indexed meshes into Vulkan colour and depth.</li><li class="todo"><span>○</span>Compare visual IDs, coverage and depth against R4 at outdoor, doorway and indoor poses.</li><li class="todo"><span>○</span>Detect a deliberately missing draw and an incorrect base vertex or transform.</li><li class="todo"><span>○</span>Move with normal input and simulation. Match portal traversal, visible geometry and LODs through a sector change.</li></ul></details>
+<details class="waiting">
+          <summary><b>N4</b><strong>Materials and sky</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Restore <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#3-draw-escape-from-the-live-level-stream">recognizable landmarks</a> from the installed game assets.</p><ul><li class="todo"><span>○</span>Decode DDS formats, mip chains and colour spaces and verify texture sampling.</li><li class="todo"><span>○</span>Apply terrain layers, building materials and static prop textures with the correct shader permutations.</li><li class="todo"><span>○</span>Check instanced foliage, alpha cutouts and LOD transitions against the R4 route.</li><li class="todo"><span>○</span>Render the sky, fog and basic lighting. List every missing material and its affected draws.</li></ul></details>
+<details class="waiting">
+          <summary><b>N5</b><strong>Walkable preview</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Exercise the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#4-finish-the-playable-loop">single-view preview</a> with the actual player and world.</p><ul><li class="todo"><span>○</span>Load the save, walk with collision and enter a building. Check the same landmarks and occlusion as R4.</li><li class="todo"><span>○</span>Reload the level repeatedly and verify that retired resources and descriptors are released.</li><li class="todo"><span>○</span>Pass resize, minimize, restore and exit without validation errors or unexplained stalls.</li><li class="todo"><span>○</span>Publish the preview revision, reproduction steps, known gaps and revised estimate.</li></ul></details>
+<details class="waiting">
+          <summary><b>N6</b><strong>Actors and HUD</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Restore <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#4-finish-the-playable-loop">live interaction</a> and game-facing model services.</p><ul><li class="todo"><span>○</span>Render dynamic rigid meshes with stable object IDs and per-object motion history.</li><li class="todo"><span>○</span>Verify skeleton poses, skinning, attachments, spawn and despawn on moving NPCs.</li><li class="todo"><span>○</span>Check first-person animation, object interaction, inventory, HUD and pause menus.</li><li class="todo"><span>○</span>Save to a fresh slot with a thumbnail and reload it. Confirm the world state and player position.</li></ul></details>
+<details class="waiting">
+          <summary><b>N7</b><strong>Lighting and effects</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Rebuild the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#after-the-first-playable-build">remaining world passes</a> with live Vulkan resources.</p><ul><li class="todo"><span>○</span>Compare G-buffer attachments, lighting resolve, local lights, sky and weather with the agreed reference.</li><li class="todo"><span>○</span>Verify all sun cascades, including off-camera and alpha-tested casters. Detect an omitted caster.</li><li class="todo"><span>○</span>Exercise decals, particles, sorted transparency and post-processing on the route.</li><li class="todo"><span>○</span>Reconcile material and pass coverage and show the gameplay preview with all remaining gaps listed.</li></ul></details>
+<details class="waiting">
+          <summary><b>N8</b><strong>First native level</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Accept <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#what-counts-as-success">playable Cordon</a> only after the complete delivery profile passes.</p><ul><li class="todo"><span>○</span>Prove independent main and PiP histories on moving frames. Check motion, lens coverage and temporal effects.</li><li class="todo"><span>○</span>Verify Vulkan ownership from loading through shutdown with no D3D rendering device, imported R4 images or replay inputs.</li><li class="todo"><span>○</span>Pass paired routes, manual play, real application switching, resize, save reload, clean exit and separate R4 recovery.</li><li class="todo"><span>○</span>Publish the build identity, launch instructions, pass inventory, comparisons and supported configuration.</li></ul></details>
+<details class="waiting">
+          <summary><b>N9</b><strong>Second level</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Test <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#what-counts-as-success">travel between maps</a> with different visibility and lighting demands.</p><ul><li class="todo"><span>○</span>Select a contrasting installed map and pin a compatible save and R4 control.</li><li class="todo"><span>○</span>Verify geometry, lights, actors and UI on the second map against its own reference.</li><li class="todo"><span>○</span>Travel from Cordon to the second map and back in one process. Check simulation and camera state.</li><li class="todo"><span>○</span>Repeat three return trips and account for live handles, retained bytes and outstanding GPU work after each unload.</li></ul></details>
+<details class="waiting">
+          <summary><b>N10</b><strong>Performance review</strong>
+          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
+          <em>0%</em></summary>
+          <p>Revisit the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/AUDIT.md">production decision</a> with equivalent gameplay workloads.</p><ul><li class="todo"><span>○</span>Match profiles, visible draws, casters and histories on two CPU-limited routes and a GPU-heavy control.</li><li class="todo"><span>○</span>Compare real frame times, tails, latency, memory and cold starts against optimized R4 and any equivalent DX12 build.</li><li class="todo"><span>○</span>Check a second adapter, FIFO restore behaviour, driver variation and remaining compatibility gaps.</li><li class="todo"><span>○</span>Publish the evidence, uncertainty, maintenance cost and recommendation for further rollout.</li></ul></details></section>
+<p>N3, N5 and N7 are previews. N8 requires playable Cordon with the full agreed profile. The ring excludes the second map and performance checks.</p>
+<section class="proof"><h2>Validation</h2><p>Planning only. R4 still renders every visible pixel of Cordon. Vulkan has presented a procedural yard and replayed selected terrain draws offscreen. Neither test runs a playable level.</p>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#what-counts-as-success">Acceptance criteria</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_HANDOFF.md">Research handoff</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/SCENE.md">Escape pass inventory</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/AUDIT.md">Known gaps</a>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_NATIVE_PROGRESS.md">Checklist</a>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_NATIVE_PROGRESS.md">Tracker history</a></section>
+<footer><span>Native tracker and dashboard by GPT-6.3 Astra (Codex)</span>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/c918f5d0ad87965ab979cf9d7c94d6f1210a39ef">c918f5d0a</a></footer>
+</div>
+<div id="research">
+<nav><strong>OGSR / Renderer</strong>
+<a class="switch" href="#native">Native level tracker ↗</a><span>Updated 13 December 2026</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/VULKAN_RESEARCH_PLAN.md">Research plan ↗</a></nav>
 <h1>R5 (Vulkan) research progress</h1>
 <section class="hero">
-<div class="ring"><strong>84%</strong></div>
-<div><div class="tag">Overall</div><div class="score">27 of 32</div>Required milestones
+<div class="ring" style="--progress:84%"><strong>84%</strong></div>
+<div><div class="tag">Overall</div><div class="score">27 of 32</div>Research milestones
 <p><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/3508937b6b3f753b27856d7b743a1a99cb534178/" title="First-parent commits since 712683f1d. Each merge counts once.">45 research commits</a></p></div>
 <div class="next"><strong class="tag">Next up · R4 and shared tools</strong><p>Redirect Windows effort. Comparative gameplay speed remains inconclusive. Keep the Vulkan yard and replays as research controls.</p></div>
 </section>
@@ -114,7 +196,7 @@ ul{padding-left:50px;padding-right:14px}
           <span class="bars"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i></span><span class="count">4/4</span>
           <em>100%</em></summary>
           <p>Decide whether a Windows production port is justified.</p><ul><li class="done"><span>✓</span>Recheck moving versus stationary workloads and hardware coverage (functional only, integrated AMD).</li><li class="done"><span>✓</span>Audit parity, timing, latency, memory, mods and feature gaps.</li><li class="done"><span>✓</span>Obtain a fresh independent review and resolve findings.</li><li class="done"><span>✓</span>Publish go, redirect or stop, retained shared improvements, a separate production estimate and the final engineering and AI retrospective.</li></ul></details></section>
-<p>All 32 milestones count equally, including the first runnable build in Phase 4B. Percentages measure research coverage, not time remaining.</p>
+<p>All 32 research milestones count equally. Phase 4B covers the procedural yard. Native level delivery has a separate checklist.</p>
 <section class="proof"><h2>Validation</h2><p>Research closed with 27 of 32 evidence checks. Native Vulkan rendered the two-camera procedural yard on RTX 3090 and integrated AMD. Escape gameplay still uses R4. Linked output, temporal history, resource lifetime, system focus and matched gameplay with frame generation remain open.</p>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/VULKAN_HANDOFF.md">Build and handoff</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/AUDIT.md">Decision audit</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/INTEGRATION.md">Native path</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/DENSITY.md">Density</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/SCENE.md">Scene inventory</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/PHASE_3.md">Phase 3 results</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/MATERIALS.md">Indexed materials</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/VISIBILITY.md">Ordered visibility</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/LIFETIME_SETUP.md#results">Lifetime results</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/VISIBILITY_INPUTS.md">Visibility inputs</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/SUN.md">Shadow replay</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/LINKED.md">Linked PiP experiments</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/TERRAIN.md">Exact terrain replay</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/MOTION_PROBE.md">Motion results</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/SAMPLING.md">Sampling controls</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/OPAQUE_REPLAY.md">Opaque replay</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/TRANSLATION.md">Shader translation</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/OPAQUE.md">Paired captures</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/HANDOFF.md">Frozen reference</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/PROVENANCE_AUDIT.md">Source audit</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/DECISIONS.md">Decisions</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/CONTRIBUTORS.md">Model performance</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/REVIEWS.md">Reviews</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/RETROSPECTIVE.md">Retrospective</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/VULKAN_CHECKPOINT.md#stationary-workload">Stationary workload</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/TIMING.md">Timing</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/STANDALONE.md">GPU results</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/CONTRACT.md">Fixture contract</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/CPU_TESTS.md">CPU tests</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/SHADERS.md">Shader sweep</a>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/VULKAN_CHECKPOINT.md">Latest checkpoint</a>
@@ -122,4 +204,6 @@ ul{padding-left:50px;padding-right:14px}
 <footer><span>Dashboard by GPT-6.3 Astra · Tracker by GPT-6.1 Terra and GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-research/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/3508937b6b3f753b27856d7b743a1a99cb534178">3508937b6</a></footer>
+</div>
+
 </main></body></html>
