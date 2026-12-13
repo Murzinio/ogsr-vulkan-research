@@ -69,7 +69,7 @@ ul{padding-left:50px;padding-right:14px}
 .ring{width:88px}.ring strong{font-size:24px}.score{font-size:21px}
 .tag{font-size:11px}.hero,.proof{padding:16px}main{padding-top:16px}}
 </style></head>
-<body><main data-revision="7acbb64f1d756198e7795f72a5bb95dbb2b11a0f" data-sequence="143">
+<body><main data-revision="f2bab13190f619f23c81117e186ed2418648524e" data-sequence="151">
 <div id="native">
 <nav><strong>OGSR / Renderer</strong>
 <a class="switch" href="#research">Research tracker ↗</a><span>Updated 13 December 2026</span><span class="poll"></span>
@@ -78,8 +78,8 @@ ul{padding-left:50px;padding-right:14px}
 <section class="hero">
 <div class="ring" style="--progress:33%"><strong>33%</strong></div>
 <div><div class="tag">N0–N8 · Delivery</div><div class="score">12 of 36</div>Level checks
-<p>N9–N10 · 0 of 8 follow-up checks<br><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/7acbb64f1d756198e7795f72a5bb95dbb2b11a0f/" title="First-parent commits since 712683f1d. Each merge counts once.">143 branch commits</a></p></div>
-<div class="next"><strong class="tag">Next up · Phase N3</strong><p>Live Cordon geometry, paused for compaction and owner approval</p></div>
+<p>N9–N10 · 0 of 8 follow-up checks<br><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/f2bab13190f619f23c81117e186ed2418648524e/" title="First-parent commits since 712683f1d. Each merge counts once.">151 branch commits</a></p></div>
+<div class="next"><strong class="tag">Next up · Phase N3</strong><p>Verify live Cordon terrain and building draws</p></div>
 </section>
 <div class="row"><h2>Phases</h2><p>Expand a phase for milestones and evidence</p></div>
 <section class="phases"><details data-phase="native-N0" class="complete">
@@ -150,13 +150,13 @@ ul{padding-left:50px;padding-right:14px}
           <em>0%</em></summary>
           <p><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#hdr-2--compatibility-and-qualification">Acceptance criteria</a> · Independent review is required before releasing each supported mode.</p><ul><li class="todo"><span>○</span>M1 · DLSS, FSR and supported Frame Generation integrations.</li><li class="todo"><span>○</span>M2 · Temporal stability, bloom, weather and exposure transitions.</li><li class="todo"><span>○</span>M3 · Monitor switching, device recreation and SDR regression.</li><li class="todo"><span>○</span>M4 · Hardware validation, performance, memory and final acceptance.</li></ul></details></section>
 <p>Planned after gameplay and SDR visual parity. HDR work requires separate owner approval.</p>
-<section class="proof"><h2>Validation</h2><p>Gemini 4 Neon Medium <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N2.md#independent-phase-review">accepted N2</a>. Vulkan presents the loading UI and reaches the Cordon save’s level callback. World drawing and live movement remain open. R4 stays the default.</p>
+<section class="proof"><h2>Validation</h2><p>Gemini 4 Neon Medium <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N2.md#independent-phase-review">accepted N2</a>. Vulkan presents the loading UI and reaches the Cordon save’s level callback. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N3.md#provenance-and-checks">The N3.1 build and CPU checks</a> agree on 4,183 draw records. Live GPU evidence and movement remain open. R4 stays the default.</p>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_NATIVE_HANDOFF.md">Native handoff</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_NATIVE_CHECKPOINT.md">Checkpoints</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#milestones-and-phase-reviews">Phase reviews</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#what-counts-as-success">Acceptance criteria</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_HANDOFF.md">Research handoff</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/SCENE.md">Escape pass inventory</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/AUDIT.md">Known gaps</a>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_NATIVE_PROGRESS.md">Checklist</a>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_NATIVE_PROGRESS.md">Tracker history</a></section>
 <footer><span>Native tracker and dashboard by GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/7acbb64f1d756198e7795f72a5bb95dbb2b11a0f">7acbb64f1</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/f2bab13190f619f23c81117e186ed2418648524e">f2bab1319</a></footer>
 </div>
 <div id="research">
 <nav><strong>OGSR / Renderer</strong>
@@ -218,7 +218,7 @@ ul{padding-left:50px;padding-right:14px}
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_CHECKPOINT.md">Checkpoint history</a></section>
 <footer><span>Dashboard by GPT-6.3 Astra · Tracker by GPT-6.1 Terra and GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/7acbb64f1d756198e7795f72a5bb95dbb2b11a0f">7acbb64f1</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/f2bab13190f619f23c81117e186ed2418648524e">f2bab1319</a></footer>
 </div>
 
 </main>
