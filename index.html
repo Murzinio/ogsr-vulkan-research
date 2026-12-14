@@ -69,17 +69,17 @@ ul{padding-left:50px;padding-right:14px}
 .ring{width:88px}.ring strong{font-size:24px}.score{font-size:21px}
 .tag{font-size:11px}.hero,.proof{padding:16px}main{padding-top:16px}}
 </style></head>
-<body><main data-revision="5fdda3d29ae1a0a871cea4546dded22055b689a1" data-sequence="272">
+<body><main data-revision="fa68851f447fe0e3c2c817b295c9796d8a0f55ab" data-sequence="273">
 <div id="native">
 <nav><strong>OGSR / Renderer</strong>
 <a class="switch" href="#research">Research tracker ↗</a><span>Updated 14 December 2026</span><span class="poll"></span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md">Level plan ↗</a></nav>
 <h1>Native Vulkan · Cordon</h1>
 <section class="hero">
-<div class="ring" style="--progress:64%"><strong>64%</strong></div>
-<div><div class="tag">N0–N8 · Delivery</div><div class="score">23 of 36</div>Level checks
-<p>N9–N10 · 0 of 8 follow-up checks<br><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/5fdda3d29ae1a0a871cea4546dded22055b689a1/" title="First-parent commits since 712683f1d. Each merge counts once.">272 branch commits</a></p></div>
-<div class="next"><strong class="tag">Next up · Phase N5</strong><p>Publish the walkable preview, remaining gaps and revised estimate</p></div>
+<div class="ring" style="--progress:67%"><strong>67%</strong></div>
+<div><div class="tag">N0–N8 · Delivery</div><div class="score">24 of 36</div>Level checks
+<p>N9–N10 · 0 of 8 follow-up checks<br><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/fa68851f447fe0e3c2c817b295c9796d8a0f55ab/" title="First-parent commits since 712683f1d. Each merge counts once.">273 branch commits</a></p></div>
+<div class="next"><strong class="tag">Next up · Phase N5</strong><p>Awaiting independent review of the walkable Cordon preview</p></div>
 </section>
 <div class="row"><h2>Phases</h2><p>Expand a phase for milestones and evidence</p></div>
 <section class="phases"><details data-phase="native-N0" class="complete">
@@ -107,11 +107,11 @@ ul{padding-left:50px;padding-right:14px}
           <span class="bars"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i></span><span class="count">4/4</span>
           <em>100%</em></summary>
           <p>Restore <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#3-draw-escape-from-the-live-level-stream">recognizable landmarks</a> from the installed game assets. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N4.md#independent-phase-review">Accepted phase review</a></p><ul><li class="done"><span>✓</span>Decode DDS formats, mip chains and colour spaces and verify texture sampling. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N4.md#verified-texture-sampling">398 images and 12 GPU samples</a></li><li class="done"><span>✓</span>Apply terrain layers, building materials and static prop textures with the correct shader permutations. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N4.md#verified-static-surfaces">Paired static evidence</a></li><li class="done"><span>✓</span>Check instanced foliage, alpha cutouts and LOD transitions against the R4 route. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n4-foliage.json">Tree receipts, controls and images</a></li><li class="done"><span>✓</span>Render the sky, fog and basic lighting. List every missing material and its affected draws. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n4-atmosphere.json">Sky and lighting</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n4-material-gaps.json">Material inventory</a></li></ul></details>
-<details data-phase="native-N5" class="started" open>
+<details data-phase="native-N5" class="complete" open>
           <summary><b>N5</b><strong>Walkable preview</strong>
-          <span class="bars"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i></i></span><span class="count">3/4</span>
-          <em>75%</em></summary>
-          <p>Exercise the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#4-finish-the-playable-loop">single-view preview</a> with the actual player and world.</p><ul><li class="done"><span>✓</span>Load the save, walk with collision and enter a building. Check the same landmarks and occlusion as R4. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n5-walk.json">Movement, collision and all 75 files</a></li><li class="done"><span>✓</span>Reload the level repeatedly and verify that retired resources and descriptors are released. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n5-reload.json">Save cycles and Vulkan trace</a></li><li class="done"><span>✓</span>Pass resize, minimize, restore and exit without validation errors or unexplained stalls. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n5-window.json">Two live window runs</a></li><li class="todo"><span>○</span>Publish the preview revision, reproduction steps, known gaps and revised estimate.</li></ul></details>
+          <span class="bars"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i></span><span class="count">4/4</span>
+          <em>100%</em></summary>
+          <p>Exercise the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#4-finish-the-playable-loop">single-view preview</a> with the actual player and world.</p><ul><li class="done"><span>✓</span>Load the save, walk with collision and enter a building. Check the same landmarks and occlusion as R4. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n5-walk.json">Movement, collision and all 75 files</a></li><li class="done"><span>✓</span>Reload the level repeatedly and verify that retired resources and descriptors are released. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n5-reload.json">Save cycles and Vulkan trace</a></li><li class="done"><span>✓</span>Pass resize, minimize, restore and exit without validation errors or unexplained stalls. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n5-window.json">Two live window runs</a></li><li class="done"><span>✓</span>Publish the preview revision, reproduction steps, known gaps and revised estimate. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N5.md#walkable-preview-revision">Walkable build</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/n5-preview.json">Final regression</a> · <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N5.md#revised-delivery-estimate">Estimate</a></li></ul></details>
 <details data-phase="native-N6" class="waiting">
           <summary><b>N6</b><strong>Actors and HUD</strong>
           <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
@@ -156,7 +156,7 @@ ul{padding-left:50px;padding-right:14px}
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_NATIVE_PROGRESS.md">Tracker history</a></section>
 <footer><span>Native tracker and dashboard by GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/5fdda3d29ae1a0a871cea4546dded22055b689a1">5fdda3d29</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/fa68851f447fe0e3c2c817b295c9796d8a0f55ab">fa68851f4</a></footer>
 </div>
 <div id="research">
 <nav><strong>OGSR / Renderer</strong>
@@ -218,7 +218,7 @@ ul{padding-left:50px;padding-right:14px}
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_CHECKPOINT.md">Checkpoint history</a></section>
 <footer><span>Dashboard by GPT-6.3 Astra · Tracker by GPT-6.1 Terra and GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/5fdda3d29ae1a0a871cea4546dded22055b689a1">5fdda3d29</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/fa68851f447fe0e3c2c817b295c9796d8a0f55ab">fa68851f4</a></footer>
 </div>
 
 </main>
