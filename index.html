@@ -69,17 +69,17 @@ ul{padding-left:50px;padding-right:14px}
 .ring{width:88px}.ring strong{font-size:24px}.score{font-size:21px}
 .tag{font-size:11px}.hero,.proof{padding:16px}main{padding-top:16px}}
 </style></head>
-<body><main data-revision="ffae396b8032595234f6bd5c347dd9e90a6f4bec" data-sequence="356">
+<body><main data-revision="3f9346f718c59604e918d968eec4533973e844a6" data-sequence="391">
 <div id="native">
 <nav><strong>OGSR / Renderer</strong>
-<a class="switch" href="#research">Research tracker ↗</a><span>Updated 14 December 2026</span><span class="poll"></span>
+<a class="switch" href="#research">Research tracker ↗</a><span>Updated 15 December 2026</span><span class="poll"></span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md">Level plan ↗</a></nav>
 <h1>Native Vulkan · Cordon</h1>
 <section class="hero">
-<div class="ring" style="--progress:78%"><strong>78%</strong></div>
-<div><div class="tag">N0–N8 · Delivery</div><div class="score">28 of 36</div>Level checks
-<p>N9–N10 · 0 of 8 follow-up checks<br><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/ffae396b8032595234f6bd5c347dd9e90a6f4bec/" title="First-parent commits since 712683f1d. Each merge counts once.">356 branch commits</a></p></div>
-<div class="next"><strong class="tag">Next up · N7 after owner approval</strong><p>Gemini 4 Neon Medium <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N6.md#independent-phase-review">accepted N6</a>. The <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N6.md#private-preview-after-acceptance">private preview</a> covers the walk, inventory, pause and fresh save. Dynamic geometry still uses diagnostic colours.</p></div>
+<div class="ring" style="--progress:81%"><strong>81%</strong></div>
+<div><div class="tag">N0–N8 · Delivery</div><div class="score">29 of 36</div>Level checks
+<p>N9–N10 · 0 of 8 follow-up checks<br><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/3f9346f718c59604e918d968eec4533973e844a6/" title="First-parent commits since 712683f1d. Each merge counts once.">391 branch commits</a></p></div>
+<div class="next"><strong class="tag">Next up · N7 M2 awaits approval</strong><p><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7.md#full-dry-cordon-comparison">Dry lighting</a> passed on stock and torch routes with 5,244 presentations and zero counted validation errors or warnings. The <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7.md#ordinary-r4-image-differences">ordinary R4 images</a> still differ in coverage and shading. The <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7.md#raster-differences-from-the-diagnostic-path">strict diagnostic comparison</a> failed on one tree pixel. Sun cascades are next. Gemini 4 Neon Medium <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N6.md#independent-phase-review">accepted N6</a>.</p></div>
 </section>
 <div class="row"><h2>Phases</h2><p>Expand a phase for milestones and evidence</p></div>
 <section class="phases"><details data-phase="native-N0" class="complete">
@@ -117,11 +117,11 @@ ul{padding-left:50px;padding-right:14px}
           <span class="bars"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i></span><span class="count">4/4</span>
           <em>100%</em></summary>
           <p>Restore <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#4-finish-the-playable-loop">live interaction</a> and game-facing model services. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#n6-composition">Required HDR readiness check</a>.</p><ul><li class="done"><span>✓</span><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N6.md#verified-rigid-draws">Render dynamic rigid meshes with stable object IDs and per-object motion history.</a></li><li class="done"><span>✓</span><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N6.md#verified-actor-lifetimes">Verify skeleton poses, skinning, attachments, spawn and despawn on moving NPCs.</a></li><li class="done"><span>✓</span><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N6.md#verified-gameplay-ui">Check first-person animation, object interaction, inventory, HUD and pause menus.</a></li><li class="done"><span>✓</span><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N6.md#verified-fresh-save-and-reload">Save to a fresh slot with a thumbnail and reload it. Confirm the world state and player position.</a></li></ul></details>
-<details data-phase="native-N7" class="waiting">
+<details data-phase="native-N7" class="started">
           <summary><b>N7</b><strong>Lighting and effects</strong>
-          <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
-          <em>0%</em></summary>
-          <p>Rebuild the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#after-the-first-playable-build">remaining world passes</a> with live Vulkan resources. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#n7-lighting">Required HDR readiness check</a>.</p><ul><li class="todo"><span>○</span>Compare G-buffer attachments, lighting resolve, local lights, sky and weather with the agreed reference.</li><li class="todo"><span>○</span>Verify all sun cascades, including off-camera and alpha-tested casters. Detect an omitted caster.</li><li class="todo"><span>○</span>Exercise decals, particles, sorted transparency and post-processing on the route.</li><li class="todo"><span>○</span>Reconcile material and pass coverage and show the gameplay preview with all remaining gaps listed.</li></ul></details>
+          <span class="bars"><i class="filled"></i><i></i><i></i><i></i></span><span class="count">1/4</span>
+          <em>25%</em></summary>
+          <p>Rebuild the <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#after-the-first-playable-build">remaining world passes</a> with live Vulkan resources. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md#n7-lighting">Required HDR readiness check</a>.</p><ul><li class="done"><span>✓</span><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7.md#full-dry-cordon-comparison">Compare G-buffer attachments, lighting resolve, local lights, sky and weather with the agreed reference.</a></li><li class="todo"><span>○</span>Verify all sun cascades, including off-camera and alpha-tested casters. Detect an omitted caster.</li><li class="todo"><span>○</span>Exercise decals, particles, sorted transparency and post-processing on the route.</li><li class="todo"><span>○</span>Reconcile material and pass coverage and show the gameplay preview with all remaining gaps listed.</li></ul></details>
 <details data-phase="native-N8" class="waiting">
           <summary><b>N8</b><strong>First native level</strong>
           <span class="bars"><i></i><i></i><i></i><i></i></span><span class="count">0/4</span>
@@ -156,7 +156,7 @@ ul{padding-left:50px;padding-right:14px}
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_NATIVE_PROGRESS.md">Tracker history</a></section>
 <footer><span>Native tracker and dashboard by GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/ffae396b8032595234f6bd5c347dd9e90a6f4bec">ffae396b8</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/3f9346f718c59604e918d968eec4533973e844a6">3f9346f71</a></footer>
 </div>
 <div id="research">
 <nav><strong>OGSR / Renderer</strong>
@@ -218,7 +218,7 @@ ul{padding-left:50px;padding-right:14px}
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_CHECKPOINT.md">Checkpoint history</a></section>
 <footer><span>Dashboard by GPT-6.3 Astra · Tracker by GPT-6.1 Terra and GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/ffae396b8032595234f6bd5c347dd9e90a6f4bec">ffae396b8</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/3f9346f718c59604e918d968eec4533973e844a6">3f9346f71</a></footer>
 </div>
 
 </main>
