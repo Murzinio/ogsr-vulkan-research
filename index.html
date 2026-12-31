@@ -69,17 +69,17 @@ ul{padding-left:50px;padding-right:14px}
 .ring{width:88px}.ring strong{font-size:24px}.score{font-size:21px}
 .tag{font-size:11px}.hero,.proof{padding:16px}main{padding-top:16px}}
 </style></head>
-<body><main data-revision="892192c5395c434399c32d9628c7ed0f894b063b" data-sequence="460">
+<body><main data-revision="992f43a0229fe4a9a04b13ca2435aaf3c28ff083" data-sequence="461">
 <div id="native">
 <nav><strong>OGSR / Renderer</strong>
-<a class="switch" href="#research">Research tracker ↗</a><span>Updated 30 December 2026</span><span class="poll"></span>
+<a class="switch" href="#research">Research tracker ↗</a><span>Updated 31 December 2026</span><span class="poll"></span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/VULKAN_REAL_LEVELS_PLAN.md">Level plan ↗</a></nav>
 <h1>Native Vulkan · Cordon</h1>
 <section class="hero">
 <div class="ring" style="--progress:86%"><strong>86%</strong></div>
 <div><div class="tag">N0–N8 · Delivery</div><div class="score">31 of 36</div>Level checks
-<p>N9–N10 · 0 of 8 follow-up checks<br><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/892192c5395c434399c32d9628c7ed0f894b063b/" title="First-parent commits since 712683f1d. Each merge counts once.">460 branch commits</a></p></div>
-<div class="next"><strong class="tag">Next up · N7 M4, resumed 29 December 2026</strong><p>The final comparison against R4 on vanilla OGSR is still open. Both restart faults passed validation on the unscored candidate. The world and HUD stayed visible across resolution changes and returned after both terrain reloads. Vulkan draws ordinary terrain without the parallax effect. Both checks must pass again on the frozen build. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7_BATCHES.md#candidate-checks-on-30-december-2026">Restart results and remaining checks</a>. The first-person weapon still needs the N7 preview, the owner&#x27;s play session and a list of remaining gaps. N7 M3 passed: <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7_M3.md">effects and the final picture</a> match ordinary R4 in six views, with at most 0.030% of the picture outside tolerance on a frame. It was tested on OGSR + GA only. The <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7_M3.md#limits">vanilla run</a> is still owed before N7 closes, and there is no public build. Two terrain parallax checks failed (it is off by default), bullet marks made during play were not compared with R4 in the game, and no self-lit surface was visible in the scored frames. The <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7_BATCHES.md">batch tracker</a> has the details. Gemini 4 Neon Medium <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N6.md#independent-phase-review">accepted N6</a>.</p></div>
+<p>N9–N10 · 0 of 8 follow-up checks<br><a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/992f43a0229fe4a9a04b13ca2435aaf3c28ff083/" title="First-parent commits since 712683f1d. Each merge counts once.">461 branch commits</a></p></div>
+<div class="next"><strong class="tag">Next up · N7 M4</strong><p>N7 passed our tests, waiting for the owner&#x27;s playtest. On vanilla Cordon, the 24 selected Vulkan frames passed comparison with R4 and repeated exactly. Two firing frames still fail on the weapon against R4 as shipped. Only those weapon pixels use a corrected R4 shadow lookup. We saw no water in the scored views. The owner will play the original executable with the same renderer. The newer executable changes only the automated replay clock. <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/N7_BATCHES.md#cordon-results-on-31-december-2026">Results, review and limits</a>. N7 remains open at 31 of 36 checks. There is no public build.</p></div>
 </section>
 <div class="row"><h2>Phases</h2><p>Expand a phase for milestones and evidence</p></div>
 <section class="phases"><details data-phase="native-N0" class="complete">
@@ -156,7 +156,7 @@ ul{padding-left:50px;padding-right:14px}
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_NATIVE_PROGRESS.md">Tracker history</a></section>
 <footer><span>Native tracker and dashboard by GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/892192c5395c434399c32d9628c7ed0f894b063b">892192c53</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/992f43a0229fe4a9a04b13ca2435aaf3c28ff083">992f43a02</a></footer>
 </div>
 <div id="research">
 <nav><strong>OGSR / Renderer</strong>
@@ -218,7 +218,7 @@ ul{padding-left:50px;padding-right:14px}
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commits/vulkan-native/docs/VULKAN_CHECKPOINT.md">Checkpoint history</a></section>
 <footer><span>Dashboard by GPT-6.3 Astra · Tracker by GPT-6.1 Terra and GPT-6.3 Astra (Codex)</span>
 <a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/blob/vulkan-native/docs/renderer/vulkan/CONTRIBUTORS.md">Model contributions</a>
-<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/892192c5395c434399c32d9628c7ed0f894b063b">892192c53</a></footer>
+<a href="https://github.com/MaartenVaanThomm/OGSR-Engine-Dlssg-Pip-scopes/commit/992f43a0229fe4a9a04b13ca2435aaf3c28ff083">992f43a02</a></footer>
 </div>
 
 </main>
